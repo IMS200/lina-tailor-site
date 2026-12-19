@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://ims200.github.io/lina-tailor-site/sitemap.xml
