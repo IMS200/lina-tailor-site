@@ -4,4 +4,4 @@
 :HL["/lina-tailor-site/_next/static/css/2202e357d7d03f33.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"contact","s":["_not-found","_global-error","icon.svg","robots.txt","sitemap.xml"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"-6zdfFDerUhCYZWmcG513","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"b2eYl8Lq_Vvsg5uWQ65fX","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
