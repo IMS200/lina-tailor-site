@@ -4,4 +4,4 @@
 :HL["/lina-tailor-site/_next/static/css/7e4adae489e88ecb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"7woWQmjuhpKDNcSrzvEuD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9NZ2Pna8T6_VbzZAasPL3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
