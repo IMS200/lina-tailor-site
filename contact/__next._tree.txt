@@ -1,7 +1,7 @@
 :HL["/lina-tailor-site/_next/static/media/546e7577bc4972bf-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/lina-tailor-site/_next/static/media/675812cc1bc8d273-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/lina-tailor-site/_next/static/media/e149ed1307c6abe9-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/lina-tailor-site/_next/static/css/db85206ea7de8997.css","style"]
+:HL["/lina-tailor-site/_next/static/css/2202e357d7d03f33.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"contact","s":["_not-found","_global-error","icon.svg","robots.txt","sitemap.xml"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"VrDbNP1f5d9priysV799Q","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"-6zdfFDerUhCYZWmcG513","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
