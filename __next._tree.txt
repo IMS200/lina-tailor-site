@@ -3,4 +3,4 @@
 :HL["/lina-tailor-site/_next/static/media/e149ed1307c6abe9-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/lina-tailor-site/_next/static/css/7e4adae489e88ecb.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"uVhP6vcvQWEtjhzq3aKfj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7woWQmjuhpKDNcSrzvEuD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
